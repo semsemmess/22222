@@ -1,0 +1,16 @@
+/workspace/ECommerce.Application/bin/Debug/net8.0/ECommerce.Application.deps.json
+/workspace/ECommerce.Application/bin/Debug/net8.0/ECommerce.Application.dll
+/workspace/ECommerce.Application/bin/Debug/net8.0/ECommerce.Application.pdb
+/workspace/ECommerce.Application/bin/Debug/net8.0/ECommerce.Core.dll
+/workspace/ECommerce.Application/bin/Debug/net8.0/ECommerce.Core.pdb
+/workspace/ECommerce.Application/obj/Debug/net8.0/ECommerce.Application.csproj.AssemblyReference.cache
+/workspace/ECommerce.Application/obj/Debug/net8.0/ECommerce.Application.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/ECommerce.Application/obj/Debug/net8.0/ECommerce.Application.AssemblyInfoInputs.cache
+/workspace/ECommerce.Application/obj/Debug/net8.0/ECommerce.Application.AssemblyInfo.cs
+/workspace/ECommerce.Application/obj/Debug/net8.0/ECommerce.Application.csproj.CoreCompileInputs.cache
+/workspace/ECommerce.Application/obj/Debug/net8.0/ECommerce.Application.sourcelink.json
+/workspace/ECommerce.Application/obj/Debug/net8.0/ECommerc.670E0CBE.Up2Date
+/workspace/ECommerce.Application/obj/Debug/net8.0/ECommerce.Application.dll
+/workspace/ECommerce.Application/obj/Debug/net8.0/refint/ECommerce.Application.dll
+/workspace/ECommerce.Application/obj/Debug/net8.0/ECommerce.Application.pdb
+/workspace/ECommerce.Application/obj/Debug/net8.0/ref/ECommerce.Application.dll
